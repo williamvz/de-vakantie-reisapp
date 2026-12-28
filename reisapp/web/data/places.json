@@ -1,0 +1,2016 @@
+[
+ {
+  "id": "billund",
+  "name": "Legoland Billund",
+  "country": "DK",
+  "lat": 55.735,
+  "lon": 9.127,
+  "type": "pretpark",
+  "icon": "blokken",
+  "animal": "trol",
+  "k": "Kijk! Allemaal blokjes! Hele huizen en dieren zijn gemaakt van kleine blokjes.",
+  "o": "In Billund is LEGO bedacht. In Legoland staan kleine steden die helemaal van steentjes zijn gebouwd.",
+  "a": "Timmerman Ole Kirk Kristiansen begon hier in 1932 met houten speelgoed. De naam LEGO komt van ‘leg godt’: Deens voor ‘speel goed’.",
+  "oq": [
+   "Waar komt LEGO vandaan?",
+   [
+    "Denemarken",
+    "Noorwegen",
+    "Nederland"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waarvan was het eerste speelgoed van LEGO gemaakt?",
+    [
+     "Plastic",
+     "Hout",
+     "Metaal"
+    ],
+    1
+   ],
+   [
+    "Wat betekent ‘leg godt’?",
+    [
+     "Bouw hoog",
+     "Speel goed",
+     "Leg neer"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    1932,
+    "Een timmerman",
+    "In zijn werkplaats maakt Ole Kirk Kristiansen houten speelgoed: eendjes, auto’s en jojo’s."
+   ],
+   [
+    1958,
+    "Klik!",
+    "Het LEGO-steentje krijgt buisjes aan de binnenkant. Steentjes van toen passen nog steeds op die van nu."
+   ],
+   [
+    1968,
+    "Legoland",
+    "Het eerste Legoland ter wereld gaat open, vlak naast de fabriek."
+   ]
+  ],
+  "facts": {
+   "techniek": "Zes gelijke LEGO-steentjes met acht noppen kun je op meer dan 900 miljoen manieren combineren.",
+   "geschiedenis": "Hout was de eerste jaren het enige materiaal. Pas later kwam er een machine die plastic kon persen."
+  },
+  "mission": {
+   "k": "Zoek een dier van blokjes!",
+   "o": "Zoek het kleinste huisje van Miniland.",
+   "a": "Zoek een gebouw in Miniland dat je op deze reis in het echt gaat zien."
+  },
+  "word": [
+   "leg godt",
+   "speel goed"
+  ]
+ },
+ {
+  "id": "skagerrak",
+  "name": "De boot over het Skagerrak",
+  "country": "NO",
+  "lat": 57.95,
+  "lon": 8.2,
+  "type": "veerboot",
+  "icon": "veerboot",
+  "animal": "zeehond",
+  "k": "Tuut tuut! De auto mag mee op de grote boot. En wij ook!",
+  "o": "Het Skagerrak is de zee tussen Denemarken en Noorwegen. Onze auto staat onderin de boot. Wij kijken bovenin naar de golven.",
+  "a": "Tussen Hirtshals en Kristiansand ligt het Skagerrak. Vikingen staken deze zee over in open houten schepen, zonder kompas. Ze keken naar de zon, de vogels en de golven.",
+  "oq": [
+   "Waar staat de auto als wij varen?",
+   [
+    "Op het dak",
+    "Onderin de boot",
+    "Achter de boot"
+   ],
+   1
+  ],
+  "aq": [
+   [
+    "Hoe vonden vikingen de weg op zee?",
+    [
+     "Met een kompas",
+     "Met zon, vogels en golven",
+     "Met vuurtorens"
+    ],
+    1
+   ],
+   [
+    "Welke twee landen verbindt onze boot?",
+    [
+     "Denemarken en Noorwegen",
+     "Zweden en Finland",
+     "Duitsland en Denemarken"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    900,
+    "Vikingschepen",
+    "Lange, smalle schepen met één zeil glijden over het water. Ze kunnen zelfs op het strand landen."
+   ],
+   [
+    1890,
+    "Stoom",
+    "Schepen hebben nu een motor op stoom. Zwarte rook, maar geen wind meer nodig."
+   ],
+   [
+    2000,
+    "Drijvend dorp",
+    "Een moderne veerboot heeft winkels, restaurants en plek voor honderden auto’s."
+   ]
+  ],
+  "facts": {
+   "dieren": "In het Skagerrak leven bruinvissen: kleine walvisachtigen, ongeveer zo lang als een volwassen mens.",
+   "natuur": "Bij Skagen, vlakbij Hirtshals, botsen de golven van twee zeeën tegen elkaar.",
+   "techniek": "Een veerboot heeft grote deuren. Auto’s rijden er aan de ene kant in en vaak aan de andere kant weer uit."
+  },
+  "mission": {
+   "k": "Zwaai naar de zee!",
+   "o": "Tel vijf andere boten.",
+   "a": "Bepaal met de zon waar het noorden is. ’s Middags om één uur (zomertijd) staat de zon ongeveer in het zuiden."
+  },
+  "word": [
+   "båt",
+   "boot"
+  ]
+ },
+ {
+  "id": "dyreparken",
+  "name": "Dyreparken Kristiansand",
+  "country": "NO",
+  "lat": 58.186,
+  "lon": 8.14,
+  "type": "dieren",
+  "icon": "eland",
+  "animal": "eland",
+  "k": "Hier wonen heel veel dieren. Zie jij de grote eland al?",
+  "o": "In Dyreparken wonen dieren uit de hele wereld. In het Noorse stuk wonen wolven, lynxen en elanden.",
+  "a": "Dyreparken is dierentuin en pretpark tegelijk. Loop zeker door de Noordse Wildernis: daar zie je wolf, lynx en eland, dieren die hier ook echt in het wild leven.",
+  "oq": [
+   "Welk dier heeft een heel groot gewei?",
+   [
+    "De lynx",
+    "De eland",
+    "De wolf"
+   ],
+   1
+  ],
+  "aq": [
+   [
+    "Welke van deze dieren leeft in Noorwegen in het wild?",
+    [
+     "De tijger",
+     "De lynx",
+     "De giraf"
+    ],
+    1
+   ],
+   [
+    "Wat gebeurt er elk jaar met het gewei van een eland?",
+    [
+     "Het valt af en groeit opnieuw",
+     "Het verandert van kleur",
+     "Niets"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1966,
+    "De poort gaat open",
+    "Het park begint klein, met maar een paar dieren."
+   ],
+   [
+    1990,
+    "Kapitein Sabeltand",
+    "De Noorse piraat Kaptein Sabeltann krijgt hier zijn eigen shows."
+   ]
+  ],
+  "facts": {
+   "dieren": "Een eland kan harder rennen dan jij kunt fietsen, en ook nog eens goed zwemmen en duiken.",
+   "natuur": "Een lynx heeft pluimpjes op zijn oren en brede poten die werken als sneeuwschoenen."
+  },
+  "mission": {
+   "k": "Doe een dier na!",
+   "o": "Kies je lievelingsdier en onthoud drie dingen.",
+   "a": "Zoek een spoor van een dier en teken het in je logboek."
+  },
+  "word": [
+   "elg",
+   "eland"
+  ]
+ },
+ {
+  "id": "preikestolen",
+  "name": "Preikestolen & Lysefjord",
+  "country": "NO",
+  "lat": 58.986,
+  "lon": 6.19,
+  "type": "wandelen",
+  "icon": "berg",
+  "animal": "trol",
+  "k": "Een heel hoge berg! Helemaal bovenop kun je alles zien.",
+  "o": "Preikestolen is een enorme platte rots, 604 meter boven het water. Hij lijkt wel een tafel voor trollen.",
+  "a": "Preikestolen steekt 604 meter boven de Lysefjord uit. De rots is losgewrikt in de ijstijd: water kroop in scheuren, bevroor, zette uit en brak de berg open.",
+  "oq": [
+   "Waar lijkt de rots Preikestolen op?",
+   [
+    "Een tafel",
+    "Een bal",
+    "Een boot"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Hoe hoog is Preikestolen?",
+    [
+     "104 meter",
+     "604 meter",
+     "2604 meter"
+    ],
+    1
+   ],
+   [
+    "Wat brak de rots los?",
+    [
+     "Een vulkaan",
+     "Bevriezend water",
+     "Vikingen"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    -10000,
+    "IJstijd",
+    "Een gletsjer vult het dal. Het ijs is honderden meters dik en schuurt de fjord uit."
+   ],
+   [
+    1900,
+    "De eerste wandelaars",
+    "Toeristen ontdekken de rots en krijgen er een pad naartoe."
+   ],
+   [
+    2013,
+    "Sherpa’s",
+    "Sherpa’s uit Nepal hebben stenen trappen gelegd op het pad."
+   ]
+  ],
+  "facts": {
+   "natuur": "De Lysefjord is ongeveer 40 kilometer lang en op sommige plekken honderden meters diep.",
+   "geschiedenis": "De naam betekent ‘preekstoel’: de plek in een kerk waar de dominee staat."
+  },
+  "mission": {
+   "k": "Maak je zo groot als een berg!",
+   "o": "Stapel een torentje van vijf steentjes en haal het daarna weer weg.",
+   "a": "Reken uit: hoeveel keer past jouw huis (ongeveer 10 meter hoog) onder Preikestolen?"
+  },
+  "word": [
+   "fjell",
+   "berg"
+  ]
+ },
+ {
+  "id": "sverd",
+  "name": "Zwaarden in de rots",
+  "country": "NO",
+  "lat": 58.941,
+  "lon": 5.671,
+  "type": "viking",
+  "icon": "zwaard",
+  "animal": "trol",
+  "k": "Wow, drie reuzenzwaarden! Van wie zouden die zijn?",
+  "o": "Drie zwaarden van wel tien meter hoog staan in de rots. Ze staan er omdat het vrede werd.",
+  "a": "Sverd i fjell herinnert aan de slag bij Hafrsfjord, rond het jaar 872. Harald Schoonhaar versloeg hier andere koningen. De zwaarden zitten vast in de rots, zodat niemand ze ooit nog kan gebruiken.",
+  "oq": [
+   "Hoeveel zwaarden staan er in de rots?",
+   [
+    "Eén",
+    "Drie",
+    "Tien"
+   ],
+   1
+  ],
+  "aq": [
+   [
+    "Waarom steken de zwaarden in de rots?",
+    [
+     "Als teken van vrede",
+     "Om ze te slijpen",
+     "Als zonnewijzer"
+    ],
+    0
+   ],
+   [
+    "Wie won de slag bij Hafrsfjord?",
+    [
+     "Erik de Rode",
+     "Harald Schoonhaar",
+     "Roald Amundsen"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    872,
+    "De slag",
+    "Vikingschepen varen op elkaar in. Harald wint en noemt zich koning."
+   ],
+   [
+    1983,
+    "Het monument",
+    "De Noorse koning Olav V onthult de drie zwaarden."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Het verhaal gaat dat Harald zijn haar niet wilde knippen tot hij koning van heel Noorwegen was.",
+   "kunst": "De grootste van de drie staat voor de koning die won, de twee kleinere voor de verliezers."
+  },
+  "mission": {
+   "k": "Sta zo recht als een zwaard!",
+   "o": "Zoek het hoogste zwaard.",
+   "a": "Verzin een vredesverdrag van drie regels voor op de achterbank."
+  },
+  "word": [
+   "sverd",
+   "zwaard"
+  ]
+ },
+ {
+  "id": "bergen",
+  "name": "Bergen & Bryggen",
+  "country": "NO",
+  "lat": 60.3975,
+  "lon": 5.3245,
+  "type": "stad",
+  "icon": "huis",
+  "animal": "geit",
+  "k": "Rode huisjes, gele huisjes, witte huisjes! Welke vind jij de mooiste?",
+  "o": "Bryggen is een rij oude houten huisjes aan het water. Ze staan een beetje scheef. Er tussendoor lopen geheime steegjes.",
+  "a": "In Bryggen woonden en werkten eeuwenlang Duitse kooplieden van de Hanze. Ze ruilden graan tegen gedroogde vis. Onder de huizen vonden archeologen honderden berichtjes in runen.",
+  "oq": [
+   "Waar zijn de huisjes van Bryggen van gemaakt?",
+   [
+    "Hout",
+    "IJs",
+    "Glas"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Wat verhandelden de kooplieden vooral in Bergen?",
+    [
+     "Gedroogde vis",
+     "Zijde",
+     "Aardappels"
+    ],
+    0
+   ],
+   [
+    "Wat vonden archeologen onder Bryggen?",
+    [
+     "Een vulkaan",
+     "Berichtjes in runen",
+     "Een piramide"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    1070,
+    "Een nieuwe stad",
+    "Koning Olav Kyrre sticht Bergen. Schepen leggen aan bij houten steigers."
+   ],
+   [
+    1360,
+    "De Hanze komt",
+    "Duitse kooplieden openen een kantoor. Ze wonen hier zonder hun gezin en mogen in de huizen geen vuur maken."
+   ],
+   [
+    1702,
+    "Brand!",
+    "Bijna de hele stad brandt af. De huizen worden op dezelfde manier herbouwd."
+   ],
+   [
+    1955,
+    "Schatten in de as",
+    "Na weer een brand gaan archeologen graven. Ze vinden stokjes met runen: boodschappenlijstjes, grapjes en liefdesbriefjes."
+   ],
+   [
+    1979,
+    "Werelderfgoed",
+    "Bryggen staat op de lijst van UNESCO: de hele wereld moet er zuinig op zijn."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Op een van de runenstokjes staat: ‘Gyda zegt dat je naar huis moet komen.’",
+   "natuur": "Bergen ligt tussen bergen die regenwolken tegenhouden. Het regent er op meer dan 200 dagen per jaar.",
+   "eten": "Op de vismarkt bij de haven kun je vis, krab en garnalen proeven."
+  },
+  "mission": {
+   "k": "Wijs een rood huisje aan!",
+   "o": "Tel de puntdaken van Bryggen.",
+   "a": "Zoek een steegje en voel hoe scheef de muren staan. Waarom zou dat zo zijn?"
+  },
+  "word": [
+   "hus",
+   "huis"
+  ]
+ },
+ {
+  "id": "floyen",
+  "name": "Fløibanen & het trollenbos",
+  "country": "NO",
+  "lat": 60.3946,
+  "lon": 5.343,
+  "type": "trein",
+  "icon": "trein",
+  "animal": "trol",
+  "k": "Met het treintje de berg op! Boven wonen trollen. Ssst!",
+  "o": "Het treintje klimt in een paar minuten de berg Fløyen op. Boven staan houten trollen in het bos, en soms lopen er geiten.",
+  "a": "De Fløibanen klimt in ongeveer zes minuten naar 320 meter hoogte. De twee wagens hangen aan één kabel: gaat de een omhoog, dan gaat de ander omlaag.",
+  "oq": [
+   "Wie wonen er in het bos op Fløyen?",
+   [
+    "Trollen",
+    "Pinguïns",
+    "Kamelen"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Hoe komt het treintje boven?",
+    [
+     "Met een kabel",
+     "Met stoom",
+     "Met paarden"
+    ],
+    0
+   ],
+   [
+    "Waarom heeft de baan twee wagens?",
+    [
+     "Voor de sier",
+     "Ze houden elkaar in balans",
+     "Voor bagage"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    1918,
+    "De eerste rit",
+    "Fløibanen gaat open. Voor het eerst kom je zonder klimmen boven."
+   ],
+   [
+    2022,
+    "Nieuwe wagens",
+    "Er rijden nieuwe wagens met grote ramen, zodat je alles goed ziet."
+   ]
+  ],
+  "facts": {
+   "techniek": "Terwijl de ene wagen daalt, trekt zijn gewicht de andere mee omhoog. Dat scheelt veel energie.",
+   "dieren": "De geiten op Fløyen eten struiken weg. Zo blijft het uitzicht open."
+  },
+  "mission": {
+   "k": "Zoek een trol!",
+   "o": "Hoeveel trollen vind je? Tel ze!",
+   "a": "Klok de rit naar boven. Klopt het: zes minuten?"
+  },
+  "word": [
+   "troll",
+   "trol"
+  ]
+ },
+ {
+  "id": "flam",
+  "name": "Flåmsbana",
+  "country": "NO",
+  "lat": 60.863,
+  "lon": 7.114,
+  "type": "trein",
+  "icon": "trein",
+  "animal": "geit",
+  "k": "Tsjoeke tsjoek! De trein rijdt langs een grote waterval.",
+  "o": "Deze trein klimt van het water tot hoog in de bergen. Hij rijdt door twintig tunnels en stopt bij een waterval.",
+  "a": "De Flåmsbana is 20 kilometer lang en klimt naar 866 meter. Het is een van de steilste gewone spoorlijnen ter wereld. Bij de waterval Kjosfossen stopt de trein, en soms klinkt er muziek van de huldra.",
+  "oq": [
+   "Waar stopt de trein?",
+   [
+    "Bij een waterval",
+    "Bij een strand",
+    "Bij een kasteel"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Door hoeveel tunnels rijdt de trein?",
+    [
+     "2",
+     "20",
+     "200"
+    ],
+    1
+   ],
+   [
+    "Wie is de huldra?",
+    [
+     "Een bosgeest uit verhalen",
+     "De machinist",
+     "Een berg"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1924,
+    "Hakken in de rots",
+    "Arbeiders beginnen aan het spoor. De meeste tunnels worden met de hand gemaakt. Eén meter duurt vaak een maand."
+   ],
+   [
+    1940,
+    "Stoomtrein",
+    "De eerste treinen rijden, nog met stoom."
+   ],
+   [
+    1944,
+    "Op stroom",
+    "De lijn rijdt nu elektrisch, met stroom uit de waterval."
+   ]
+  ],
+  "facts": {
+   "techniek": "De trein heeft meerdere remsystemen, en elk kan de trein in zijn eentje stoppen.",
+   "natuur": "In één uur rijd je van een groen dal naar een kaal hooggebergte, waar in de zomer nog sneeuw kan liggen.",
+   "geschiedenis": "Volgens oude verhalen lokt de huldra mensen met muziek de bergen in. Je herkent haar aan haar koeienstaart."
+  },
+  "mission": {
+   "k": "Doe de trein na: tsjoek tsjoek!",
+   "o": "Tel de tunnels!",
+   "a": "Tel de tunnels en kijk of je aan 20 komt."
+  },
+  "word": [
+   "tog",
+   "trein"
+  ]
+ },
+ {
+  "id": "gudvangen",
+  "name": "Vikingdorp Njardarheimr",
+  "country": "NO",
+  "lat": 60.881,
+  "lon": 6.841,
+  "type": "viking",
+  "icon": "vikingschip",
+  "animal": "vos",
+  "k": "Hallo vikingen! Ze wonen in houten huizen en koken op een vuur.",
+  "o": "In dit dorp leven mensen net als de vikingen van vroeger. Ze smeden, koken en gooien met bijlen.",
+  "a": "Njardarheimr is een nagebouwd vikingdorp aan de Nærøyfjord. De meeste vikingen waren geen rovers maar boeren, handelaren en vakmensen. En een helm met hoorns? Die droegen ze niet!",
+  "oq": [
+   "Waar koken vikingen op?",
+   [
+    "Een vuur",
+    "Een magnetron",
+    "Een kacheltje op gas"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Droegen vikingen helmen met hoorns?",
+    [
+     "Ja, altijd",
+     "Nee, dat is later verzonnen",
+     "Alleen de koning"
+    ],
+    1
+   ],
+   [
+    "Wat waren de meeste vikingen?",
+    [
+     "Boeren en handelaren",
+     "Piraten",
+     "Ridders"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    793,
+    "De eerste grote overval",
+    "Vikingen vallen het klooster Lindisfarne in Engeland aan. Zo begint de vikingtijd."
+   ],
+   [
+    1000,
+    "Naar Amerika",
+    "Leif Eriksson zeilt naar Noord-Amerika, bijna 500 jaar vóór Columbus."
+   ],
+   [
+    1066,
+    "Het einde",
+    "Koning Harald Hardrada verliest in Engeland. Vaak noemen we dit het einde van de vikingtijd."
+   ],
+   [
+    2017,
+    "Het dorp",
+    "In Gudvangen gaat het nagebouwde vikingdorp open."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Vikingen waren juist heel schoon: archeologen vinden veel kammen en pincetten.",
+   "techniek": "Vikingen bouwden schepen met planken die over elkaar heen vallen. Daardoor bogen ze mee met de golven.",
+   "eten": "Vikingen aten pap, brood, vis en bessen. Aardappels kenden ze nog niet!"
+  },
+  "mission": {
+   "k": "Roep als een viking!",
+   "o": "Vraag een viking hoe die heet.",
+   "a": "Stel een viking een vraag waarop jij het antwoord nog niet weet. Schrijf het in je logboek."
+  },
+  "word": [
+   "viking",
+   "viking"
+  ]
+ },
+ {
+  "id": "naeroyfjord",
+  "name": "Varen op de Nærøyfjord",
+  "country": "NO",
+  "lat": 60.94,
+  "lon": 6.93,
+  "type": "boottocht",
+  "icon": "fjord",
+  "animal": "zeehond",
+  "k": "Wij varen tussen de hoge bergen. Zie je de waterval?",
+  "o": "Een fjord is een arm van de zee tussen hoge bergen. Deze is heel smal. Kijk goed: soms zie je een zeehond.",
+  "a": "De Nærøyfjord is op zijn smalst maar 250 meter breed, tussen bergen tot 1700 meter hoog. Een gletsjer heeft dit dal uitgeschuurd; daarna stroomde de zee erin.",
+  "oq": [
+   "Wat is een fjord?",
+   [
+    "Zee tussen bergen",
+    "Een soort brood",
+    "Een grote boot"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Wie maakte de fjord?",
+    [
+     "Een gletsjer",
+     "Een aardbeving",
+     "De vikingen"
+    ],
+    0
+   ],
+   [
+    "Is het water in een fjord zoet of zout?",
+    [
+     "Vooral zout",
+     "Altijd zoet",
+     "Het is ijs"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    -10000,
+    "IJs",
+    "Een dikke gletsjer ligt in het dal en schuurt het steeds dieper uit."
+   ],
+   [
+    900,
+    "Vikingweg",
+    "Vikingen gebruiken de fjord als snelweg: over water ging het sneller dan over land."
+   ],
+   [
+    2005,
+    "Werelderfgoed",
+    "UNESCO zet de Nærøyfjord op de werelderfgoedlijst."
+   ]
+  ],
+  "facts": {
+   "natuur": "Watervallen langs de fjord komen van smeltende sneeuw boven op de bergen.",
+   "dieren": "Je kunt hier zeehonden, bruinvissen en zeearenden zien."
+  },
+  "mission": {
+   "k": "Zoek een waterval!",
+   "o": "Tel de watervallen.",
+   "a": "Roep iets naar de bergwand (als het mag) en tel hoe lang de echo wegblijft."
+  },
+  "word": [
+   "foss",
+   "waterval"
+  ]
+ },
+ {
+  "id": "borgund",
+  "name": "Staafkerk van Borgund",
+  "country": "NO",
+  "lat": 61.047,
+  "lon": 7.812,
+  "type": "kerk",
+  "icon": "staafkerk",
+  "animal": "vos",
+  "k": "Een kerk met drakenkoppen! De draken passen op de kerk.",
+  "o": "Deze houten kerk is ruim 800 jaar oud. Op het dak zitten drakenkoppen. Die moesten het kwaad wegjagen.",
+  "a": "De staafkerk van Borgund is rond 1180 gebouwd en bijna niet veranderd. Christelijke kruisen en drakenkoppen zitten samen op één dak: het nieuwe geloof en de oude verhalen door elkaar.",
+  "oq": [
+   "Wat zit er op het dak van de kerk?",
+   [
+    "Drakenkoppen",
+    "Ballonnen",
+    "Een glijbaan"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Hoe oud is de kerk ongeveer?",
+    [
+     "100 jaar",
+     "800 jaar",
+     "5000 jaar"
+    ],
+    1
+   ],
+   [
+    "Waarom zitten er drakenkoppen op?",
+    [
+     "Om kwaad te verjagen",
+     "Voor de regen",
+     "Als windwijzer"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1180,
+    "Gebouwd",
+    "Bouwers zetten hoge houten palen, ‘staven’, op een rand van stenen. Zo blijft het hout droog."
+   ],
+   [
+    1350,
+    "De pest",
+    "Een vreselijke ziekte treft Noorwegen. Veel dorpen en kerken raken verlaten."
+   ],
+   [
+    1877,
+    "Gered",
+    "Een vereniging koopt de kerk om hem te bewaren."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "In het hout zijn runen gekrast door mensen van toen. Een soort middeleeuwse graffiti!",
+   "techniek": "Het hout is ingesmeerd met teer. Daarom is de kerk zo donker en ruikt hij een beetje naar kampvuur.",
+   "kunst": "Bij de deur kronkelen uitgesneden slangen en draken door elkaar."
+  },
+  "mission": {
+   "k": "Zoek een draak!",
+   "o": "Hoeveel drakenkoppen zie je?",
+   "a": "Zoek de runen of het houtsnijwerk en teken een stukje na."
+  },
+  "word": [
+   "drage",
+   "draak"
+  ]
+ },
+ {
+  "id": "oslo_fram",
+  "name": "Oslo: poolschip Fram",
+  "country": "NO",
+  "lat": 59.903,
+  "lon": 10.699,
+  "type": "museum",
+  "icon": "schip",
+  "animal": "ijsbeer",
+  "k": "Een groot schip dat naar het ijs is gevaren. Brrr, koud!",
+  "o": "De Fram is een schip dat naar de Noordpool én de Zuidpool voer. Je mag erin lopen!",
+  "a": "De Fram is speciaal gebouwd om vast te vriezen. Door de ronde romp duwt het ijs het schip omhoog in plaats van het te kraken. Roald Amundsen voer ermee richting de Zuidpool.",
+  "oq": [
+   "Waar voer de Fram naartoe?",
+   [
+    "Naar het poolijs",
+    "Naar de woestijn",
+    "Naar de maan"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waarom is de romp van de Fram rond?",
+    [
+     "Dan duwt ijs hem omhoog",
+     "Dan is hij sneller",
+     "Dat was mode"
+    ],
+    0
+   ],
+   [
+    "Wie was het eerst op de Zuidpool?",
+    [
+     "Scott",
+     "Amundsen",
+     "Nansen"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    1892,
+    "Te water",
+    "Scheepsbouwer Colin Archer bouwt de Fram voor Fridtjof Nansen."
+   ],
+   [
+    1893,
+    "Expres vastvriezen",
+    "Nansen laat het schip invriezen en drijft bijna drie jaar met het ijs mee."
+   ],
+   [
+    1911,
+    "De Zuidpool",
+    "Op 14 december staat Amundsen als eerste mens op de Zuidpool."
+   ],
+   [
+    1936,
+    "Museum",
+    "Om het schip heen is een museum gebouwd."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Aan boord was al elektrisch licht, van een windmolen op het dek.",
+   "dieren": "De poolreizigers reisden met sledehonden. IJsberen wonen alleen bij de Noordpool, pinguïns bij de zuidelijke zeeën.",
+   "techniek": "Tussen de wanden zit een dikke laag isolatie, tegen kou tot ver onder nul."
+  },
+  "mission": {
+   "k": "Bibber van de kou!",
+   "o": "Zoek de slaapkamers van de bemanning.",
+   "a": "Vind uit wat de bemanning at tijdens die drie jaar in het ijs."
+  },
+  "word": [
+   "is",
+   "ijs"
+  ]
+ },
+ {
+  "id": "oslo_opera",
+  "name": "Oslo: het dak van de Opera",
+  "country": "NO",
+  "lat": 59.9075,
+  "lon": 10.753,
+  "type": "stad",
+  "icon": "huis",
+  "animal": "ijsbeer",
+  "k": "Wij lopen op een wit dak! Tot helemaal bovenaan.",
+  "o": "Op de Opera van Oslo mag je op het dak lopen. Het lijkt wel een ijsberg in het water.",
+  "a": "Het operagebouw uit 2008 lijkt op een ijsberg die uit de fjord oprijst. Het dak loopt door tot in het water en is voor iedereen: je mag er gewoon op wandelen.",
+  "oq": [
+   "Waar mag je lopen bij de Opera?",
+   [
+    "Op het dak",
+    "Op het water",
+    "Door de muur"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waar lijkt de Opera op?",
+    [
+     "Een ijsberg",
+     "Een banaan",
+     "Een vikinghelm"
+    ],
+    0
+   ],
+   [
+    "Hoe heette Oslo tot 1925 een hele tijd?",
+    [
+     "Kristiania",
+     "Nieuw-Bergen",
+     "Haraldstad"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1048,
+    "Oslo begint",
+    "Volgens een oude saga sticht koning Harald Hardrada de stad."
+   ],
+   [
+    1624,
+    "Een nieuwe naam",
+    "Na een grote brand bouwt koning Christiaan IV de stad opnieuw en noemt haar naar zichzelf: Christiania."
+   ],
+   [
+    1925,
+    "Weer Oslo",
+    "De stad krijgt haar oude naam terug."
+   ],
+   [
+    2008,
+    "De Opera",
+    "Het witte gebouw gaat open."
+   ]
+  ],
+  "facts": {
+   "kunst": "In het water drijft een kunstwerk van glas en staal dat meedraait met wind en getij.",
+   "techniek": "Het dak is gemaakt van tienduizenden witte stenen platen die als een puzzel in elkaar passen."
+  },
+  "mission": {
+   "k": "Loop helemaal naar boven!",
+   "o": "Zoek het hoogste punt.",
+   "a": "Zoek vanaf het dak drie gebouwen die jonger zijn dan jij denkt."
+  },
+  "word": [
+   "tak",
+   "dak"
+  ]
+ },
+ {
+  "id": "vigeland",
+  "name": "Oslo: Vigelandpark",
+  "country": "NO",
+  "lat": 59.927,
+  "lon": 10.7,
+  "type": "wandelen",
+  "icon": "boom",
+  "animal": "vos",
+  "k": "Allemaal stenen mensen! Eentje is heel boos. Kun jij ook boos kijken?",
+  "o": "In dit park staan meer dan 200 beelden van mensen. Het beroemdste is een boos jongetje.",
+  "a": "Gustav Vigeland maakte hier meer dan 200 beelden: van baby tot opa, van blij tot woedend. De hoge zuil bestaat uit 121 mensen en is uit één blok steen gehakt.",
+  "oq": [
+   "Hoe kijkt het beroemdste jongetje?",
+   [
+    "Boos",
+    "Slaperig",
+    "Blij"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Uit hoeveel stukken steen bestaat de grote zuil?",
+    [
+     "Eén",
+     "121",
+     "200"
+    ],
+    0
+   ],
+   [
+    "Wat laat het park zien?",
+    [
+     "Het leven van mensen",
+     "Dieren van Noorwegen",
+     "Vikinggoden"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1924,
+    "Eén kunstenaar",
+    "Vigeland werkt tientallen jaren aan het park."
+   ],
+   [
+    1943,
+    "De zuil klaar",
+    "Drie steenhouwers hebben zo’n veertien jaar aan de zuil gehakt."
+   ]
+  ],
+  "facts": {
+   "kunst": "Vigeland ontwierp niet alleen de beelden, maar ook de poorten, de brug en de lantaarns.",
+   "natuur": "In het park groeien duizenden rozen."
+  },
+  "mission": {
+   "k": "Kijk net zo boos als het beeld!",
+   "o": "Doe drie beelden na.",
+   "a": "Kies één beeld en verzin wat er een minuut eerder gebeurde."
+  },
+  "word": [
+   "sint",
+   "boos"
+  ]
+ },
+ {
+  "id": "lillehammer",
+  "name": "Lillehammer & Hunderfossen",
+  "country": "NO",
+  "lat": 61.225,
+  "lon": 10.43,
+  "type": "pretpark",
+  "icon": "trol",
+  "animal": "trol",
+  "k": "Een reuzentrol! Hij is zo groot als een huis. Dag trol!",
+  "o": "Bij Hunderfossen staat een enorme trol. In het park wonen allemaal sprookjesfiguren.",
+  "a": "In Lillehammer waren in 1994 de Olympische Winterspelen. Hunderfossen, iets verderop, is een sprookjespark rond Noorse volksverhalen, met een reusachtige trol.",
+  "oq": [
+   "Wie is er zo groot als een huis?",
+   [
+    "De trol",
+    "De muis",
+    "De eend"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Wat was er in 1994 in Lillehammer?",
+    [
+     "Olympische Winterspelen",
+     "Een vulkaan",
+     "Een kroning"
+    ],
+    0
+   ],
+   [
+    "Wat gebeurt er volgens verhalen met trollen in zonlicht?",
+    [
+     "Ze worden steen",
+     "Ze worden bruin",
+     "Ze gaan zingen"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1841,
+    "Sprookjes",
+    "Asbjørnsen en Moe verzamelen Noorse volksverhalen, vol trollen."
+   ],
+   [
+    1994,
+    "De Spelen",
+    "Sporters uit de hele wereld komen naar Lillehammer."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Twee vrienden trokken door het land om sprookjes op te schrijven. Anders waren ze misschien vergeten.",
+   "sport": "Bij de Winterspelen sprongen skiërs hier meer dan honderd meter ver."
+  },
+  "mission": {
+   "k": "Brul als een trol!",
+   "o": "Verzin een naam voor de trol.",
+   "a": "Vertel een trollenverhaal van precies vijf zinnen."
+  },
+  "word": [
+   "eventyr",
+   "sprookje"
+  ]
+ },
+ {
+  "id": "geiranger",
+  "name": "Geirangerfjord",
+  "country": "NO",
+  "lat": 62.101,
+  "lon": 7.094,
+  "type": "boottocht",
+  "icon": "waterval",
+  "animal": "zeehond",
+  "k": "Zeven watervallen naast elkaar! Dat zijn de zeven zusjes.",
+  "o": "Bij Geiranger valt het water van heel hoog naar beneden. Zeven watervallen naast elkaar heten de Zeven Zussen.",
+  "a": "Langs de Geirangerfjord hangen oude boerderijtjes op randen in de rots. Tegenover de Zeven Zussen ligt ‘de Vrijer’, die volgens het verhaal al eeuwen met ze wil trouwen.",
+  "oq": [
+   "Hoeveel zussen heeft de waterval?",
+   [
+    "Twee",
+    "Zeven",
+    "Twintig"
+   ],
+   1
+  ],
+  "aq": [
+   [
+    "Hoe heet de waterval tegenover de Zeven Zussen?",
+    [
+     "De Vrijer",
+     "De Trol",
+     "De Broer"
+    ],
+    0
+   ],
+   [
+    "Waarom staat Geiranger op de UNESCO-lijst?",
+    [
+     "Om het bijzondere landschap",
+     "Om een kasteel",
+     "Om een schatkaart"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1869,
+    "De eerste cruise",
+    "Een schip met toeristen vaart de fjord in."
+   ],
+   [
+    1889,
+    "De bergweg",
+    "Een weg met veel haarspeldbochten verbindt Geiranger met de bergen."
+   ],
+   [
+    2005,
+    "Werelderfgoed",
+    "De fjord komt op de UNESCO-lijst."
+   ]
+  ],
+  "facts": {
+   "natuur": "In een droge zomer zie je soms minder dan zeven zussen: ze leven van smeltwater.",
+   "geschiedenis": "Kinderen op de hoge boerderijen werden soms vastgebonden met een touw, zodat ze niet van de rand vielen."
+  },
+  "mission": {
+   "k": "Maak het geluid van water!",
+   "o": "Zijn alle zeven zussen er? Tel ze!",
+   "a": "Zoek een verlaten boerderij op de bergwand. Hoe kwamen ze daar boven?"
+  },
+  "word": [
+   "sju",
+   "zeven"
+  ]
+ },
+ {
+  "id": "alesund",
+  "name": "Ålesund",
+  "country": "NO",
+  "lat": 62.472,
+  "lon": 6.154,
+  "type": "stad",
+  "icon": "huis",
+  "animal": "papegaaiduiker",
+  "k": "Torentjes, bootjes en kleurige huizen, midden in de zee!",
+  "o": "Ålesund ligt op eilandjes. Na een grote brand is de stad helemaal nieuw gebouwd, met torentjes en versieringen.",
+  "a": "In één nacht in 1904 brandde Ålesund bijna helemaal af. Binnen een paar jaar stond er een nieuwe stad, in de mode van toen: jugendstil, met torens, bloemen en draken.",
+  "oq": [
+   "Waar ligt Ålesund op?",
+   [
+    "Eilandjes",
+    "Een vulkaan",
+    "Een wolk"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Wat gebeurde er in 1904?",
+    [
+     "Een stadsbrand",
+     "Een zeeslag",
+     "Een aardbeving"
+    ],
+    0
+   ],
+   [
+    "Hoe heet de bouwstijl van Ålesund?",
+    [
+     "Jugendstil",
+     "Gotiek",
+     "Lego"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1904,
+    "De brand",
+    "Ongeveer tienduizend mensen raken in één winternacht hun huis kwijt."
+   ],
+   [
+    1907,
+    "Herbouwd",
+    "Jonge architecten hebben een compleet nieuwe stad ontworpen."
+   ]
+  ],
+  "facts": {
+   "kunst": "Zoek boven de deuren: er zitten maskers, planten en dieren in de gevels verstopt.",
+   "dieren": "Op het eiland Runde, in de buurt, broeden in de zomer heel veel papegaaiduikers."
+  },
+  "mission": {
+   "k": "Zoek een torentje!",
+   "o": "Zoek drie gevels met een dier.",
+   "a": "Tel de trappen naar uitkijkpunt Aksla. Het zijn er ruim 400!"
+  },
+  "word": [
+   "øy",
+   "eiland"
+  ]
+ },
+ {
+  "id": "trondheim",
+  "name": "Trondheim & de Nidarosdom",
+  "country": "NO",
+  "lat": 63.427,
+  "lon": 10.397,
+  "type": "kerk",
+  "icon": "staafkerk",
+  "animal": "vos",
+  "k": "Een heel grote kerk vol stenen poppetjes.",
+  "o": "De Nidarosdom is een reusachtige oude kerk. Aan de voorkant staan rijen beelden.",
+  "a": "Trondheim heette vroeger Nidaros en is gesticht in de vikingtijd. De kathedraal staat op het graf van koning Olav, die in 1030 in een veldslag stierf.",
+  "oq": [
+   "Wat staat er op de voorkant van de kerk?",
+   [
+    "Beelden",
+    "Fietsen",
+    "Bomen"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Op wiens graf staat de kerk?",
+    [
+     "Koning Olav",
+     "Leif Eriksson",
+     "Nansen"
+    ],
+    0
+   ],
+   [
+    "Hoe heette Trondheim vroeger?",
+    [
+     "Nidaros",
+     "Bryggen",
+     "Kristiania"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    997,
+    "Gesticht",
+    "Koning Olav Tryggvason sticht de stad aan de rivier."
+   ],
+   [
+    1030,
+    "De slag bij Stiklestad",
+    "Koning Olav Haraldsson sterft. Hij wordt later heilig verklaard."
+   ],
+   [
+    1070,
+    "De bouw begint",
+    "Op zijn graf komt een kerk, waar pelgrims te voet naartoe trekken."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Pelgrims lopen nog altijd naar Trondheim. Eén route vanaf Oslo is ongeveer 640 kilometer.",
+   "techniek": "Trondheim heeft een fietslift, die je met een voetplaatje de heuvel op duwt."
+  },
+  "mission": {
+   "k": "Zoek een beeld met een kroon!",
+   "o": "Zoek de oude stadsbrug.",
+   "a": "Zoek de beeldhouwersgrap: er staan modernere gezichten tussen."
+  },
+  "word": [
+   "konge",
+   "koning"
+  ]
+ },
+ {
+  "id": "lofoten",
+  "name": "Lofoten",
+  "country": "NO",
+  "lat": 68.13,
+  "lon": 13.75,
+  "type": "strand",
+  "icon": "rorbu",
+  "animal": "papegaaiduiker",
+  "k": "Rode huisjes op pootjes in het water. En de zon gaat niet slapen!",
+  "o": "Op de Lofoten staan rode vissershuisjes op palen. In de zomer blijft de zon hier dagenlang op.",
+  "a": "De Lofoten liggen boven de poolcirkel. Hier leefde een machtig vikinghoofd in een huis van 83 meter lang. De rijkdom kwam van gedroogde kabeljauw: stokvis.",
+  "oq": [
+   "Wat doet de zon hier in de zomer?",
+   [
+    "Blijft op",
+    "Wordt blauw",
+    "Gaat vroeg slapen"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Hoe lang was het vikinghuis in Borg?",
+    [
+     "8 meter",
+     "83 meter",
+     "830 meter"
+    ],
+    1
+   ],
+   [
+    "Wat is stokvis?",
+    [
+     "Gedroogde vis",
+     "Een vissersboot",
+     "Een zwaard"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    600,
+    "Het grote huis",
+    "In Borg woont een hoofdman in een enorm langhuis."
+   ],
+   [
+    1100,
+    "Stokvis",
+    "Gedroogde kabeljauw gaat per schip naar heel Europa."
+   ],
+   [
+    1981,
+    "Gevonden",
+    "Een boer ploegt scherven omhoog. Archeologen ontdekken het grootste vikinghuis tot dan toe."
+   ]
+  ],
+  "facts": {
+   "dieren": "Zeearenden hebben hier vleugels zo breed als een hele bank: meer dan twee meter.",
+   "natuur": "Wit zand en blauw water, maar koud! In de zomer is de zee hier meestal rond de 12 graden.",
+   "geschiedenis": "Vissers sliepen in rorbuer: hutjes op palen, vlak bij hun boot."
+  },
+  "mission": {
+   "k": "Zwaai naar de zon!",
+   "o": "Zoek een rek waar vis op droogt.",
+   "a": "Maak een foto of tekening om middernacht. Waar staat de zon?"
+  },
+  "word": [
+   "sol",
+   "zon"
+  ]
+ },
+ {
+  "id": "nigardsbreen",
+  "name": "Gletsjer Nigardsbreen",
+  "country": "NO",
+  "lat": 61.68,
+  "lon": 7.2,
+  "type": "gletsjer",
+  "icon": "gletsjer",
+  "animal": "ijsbeer",
+  "k": "Een berg van blauw ijs! Midden in de zomer.",
+  "o": "Een gletsjer is een rivier van ijs. Hij beweegt heel langzaam, elke dag een klein stukje.",
+  "a": "Nigardsbreen is een arm van de Jostedalsbreen, de grootste gletsjer van het Europese vasteland. Het ijs is blauw omdat het alle andere kleuren van het licht opslokt.",
+  "oq": [
+   "Wat is een gletsjer?",
+   [
+    "Een rivier van ijs",
+    "Een ijsje",
+    "Een koude zee"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waarom is gletsjerijs blauw?",
+    [
+     "Het slokt andere kleuren op",
+     "Er zit verf in",
+     "Het weerspiegelt de zee"
+    ],
+    0
+   ],
+   [
+    "Wat deed Nigardsbreen in 1743?",
+    [
+     "Boerderijen platwalsen",
+     "Verdwijnen",
+     "Zingen"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1743,
+    "Het ijs komt",
+    "De gletsjer groeit zo snel dat hij boerderijen onder het ijs duwt."
+   ],
+   [
+    1900,
+    "Terugtrekken",
+    "Het ijs smelt steeds verder terug en laat een meer achter."
+   ],
+   [
+    2000,
+    "Kwetsbaar",
+    "Door de opwarming van de aarde worden gletsjers sneller kleiner."
+   ]
+  ],
+  "facts": {
+   "natuur": "In gletsjerijs zitten luchtbelletjes van heel lang geleden.",
+   "geschiedenis": "Vroeger was het hier kouder. Die tijd heet de Kleine IJstijd."
+  },
+  "mission": {
+   "k": "Voel iets kouds!",
+   "o": "Zoek een steen met krassen van het ijs.",
+   "a": "Zoek de paaltjes met jaartallen: tot daar kwam het ijs."
+  },
+  "word": [
+   "bre",
+   "gletsjer"
+  ]
+ },
+ {
+  "id": "goteborg",
+  "name": "Göteborg: Liseberg",
+  "country": "SE",
+  "lat": 57.695,
+  "lon": 11.993,
+  "type": "pretpark",
+  "icon": "reuzenrad",
+  "animal": "konijn",
+  "k": "Draaien, zwaaien en suizen! En er zijn groene konijnen!",
+  "o": "Liseberg is een groot pretpark midden in de stad. Groene konijnen zijn de mascottes.",
+  "a": "Liseberg ging open in 1923. De houten achtbaan Balder buigt expres een beetje mee: stijf hout zou breken.",
+  "oq": [
+   "Welke kleur hebben de konijnen van Liseberg?",
+   [
+    "Groen",
+    "Paars",
+    "Blauw"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waarom beweegt een houten achtbaan een beetje?",
+    [
+     "Anders breekt het hout",
+     "Hij is kapot",
+     "Door de wind"
+    ],
+    0
+   ],
+   [
+    "Wie hielpen bij het bouwen van Göteborg?",
+    [
+     "Nederlanders",
+     "Romeinen",
+     "Spanjaarden"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1621,
+    "Een nieuwe stad",
+    "De Zweedse koning sticht Göteborg. Nederlanders helpen, want die weten alles van bouwen op natte grond."
+   ],
+   [
+    1923,
+    "Liseberg",
+    "Het pretpark gaat open bij een grote tentoonstelling."
+   ],
+   [
+    2003,
+    "Balder",
+    "De grote houten achtbaan opent."
+   ]
+  ],
+  "facts": {
+   "techniek": "Een achtbaan heeft na de eerste heuvel geen motor nodig: de zwaartekracht doet de rest.",
+   "geschiedenis": "De grachten van Göteborg zijn door Nederlanders bedacht. Lijkt het op thuis?"
+  },
+  "mission": {
+   "k": "Zoek een groen konijn!",
+   "o": "Zoek drie konijnen.",
+   "a": "Zoek de grachten en ontdek één ding dat op Nederland lijkt."
+  },
+  "word": [
+   "kanin",
+   "konijn"
+  ]
+ },
+ {
+  "id": "stockholm_vasa",
+  "name": "Stockholm: het Vasaschip",
+  "country": "SE",
+  "lat": 59.328,
+  "lon": 18.091,
+  "type": "museum",
+  "icon": "schip",
+  "animal": "zeehond",
+  "k": "Een reuzenschip! Het heeft heel lang op de bodem van de zee geslapen.",
+  "o": "De Vasa zonk al op zijn eerste vaart. Meer dan driehonderd jaar later is hij weer omhoog gehaald.",
+  "a": "Op 10 augustus 1628 zonk de Vasa na ongeveer 1300 meter varen. Het schip was te hoog en te smal. In het koude, brakke water bleef het hout bewaard.",
+  "oq": [
+   "Wat gebeurde er met de Vasa?",
+   [
+    "Hij zonk meteen",
+    "Hij vloog weg",
+    "Hij brandde af"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waarom zonk de Vasa?",
+    [
+     "Te hoog en te smal",
+     "Door piraten",
+     "Door een ijsberg"
+    ],
+    0
+   ],
+   [
+    "Hoe lang lag hij onder water?",
+    [
+     "33 jaar",
+     "333 jaar",
+     "3333 jaar"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    1628,
+    "De eerste en laatste vaart",
+    "Een windvlaag duwt het schip scheef. Water stroomt door de kanonnenluiken naar binnen."
+   ],
+   [
+    1956,
+    "Gevonden",
+    "Anders Franzén zoekt jarenlang en vindt het wrak."
+   ],
+   [
+    1961,
+    "Boven water",
+    "Voor het eerst in 333 jaar komt de Vasa boven."
+   ],
+   [
+    1990,
+    "Het museum",
+    "Het schip krijgt een eigen museum."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Matrozen renden vooraf als test over het dek. Het schip wiebelde zo dat ze moesten stoppen.",
+   "techniek": "Het natte hout is jarenlang besproeid met een soort was, zodat het niet zou barsten.",
+   "kunst": "Op het schip zitten honderden houten beelden. Ze waren vroeger felgekleurd."
+  },
+  "mission": {
+   "k": "Zoek een leeuw op het schip!",
+   "o": "Hoeveel leeuwen vind je?",
+   "a": "Leg uit in je logboek: wat zou jij veranderen aan het ontwerp?"
+  },
+  "word": [
+   "skepp",
+   "schip"
+  ]
+ },
+ {
+  "id": "vimmerby",
+  "name": "De wereld van Astrid Lindgren",
+  "country": "SE",
+  "lat": 57.675,
+  "lon": 15.843,
+  "type": "pretpark",
+  "icon": "huis",
+  "animal": "konijn",
+  "k": "Hier woont Pippi Langkous, met haar paard en haar aapje!",
+  "o": "In Vimmerby lopen Pippi, Emil en Ronja echt rond. Je kunt naar binnen in hun huizen.",
+  "a": "Astrid Lindgren groeide op een boerderij bij Vimmerby op. Pippi begon als verhaal voor haar zieke dochter, die de naam zelf verzon.",
+  "oq": [
+   "Hoe heet het sterkste meisje ter wereld?",
+   [
+    "Pippi",
+    "Emma",
+    "Elsa"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Wie bedacht de naam Pippi Langkous?",
+    [
+     "Astrids dochter",
+     "De koning",
+     "Een uitgever"
+    ],
+    0
+   ],
+   [
+    "Wanneer kwam het eerste Pippi-boek uit?",
+    [
+     "1845",
+     "1945",
+     "2005"
+    ],
+    1
+   ]
+  ],
+  "time": [
+   [
+    1907,
+    "Astrid geboren",
+    "Op boerderij Näs wordt Astrid geboren."
+   ],
+   [
+    1945,
+    "Pippi",
+    "Het eerste boek over Pippi verschijnt."
+   ],
+   [
+    1981,
+    "Een klein huisje",
+    "Een paar gezinnen bouwen de verhalen na. Dat wordt het park."
+   ]
+  ],
+  "facts": {
+   "kunst": "Astrid schreef haar verhalen eerst in steno: een soort geheimschrift van krabbels.",
+   "geschiedenis": "Mede door Astrid kwam er in Zweden een strengere wet om dieren beter te behandelen."
+  },
+  "mission": {
+   "k": "Loop achteruit, net als Pippi!",
+   "o": "Zoek het paard.",
+   "a": "Bedenk een nieuw avontuur voor Pippi in Noorwegen."
+  },
+  "word": [
+   "häst",
+   "paard"
+  ]
+ },
+ {
+  "id": "oresund",
+  "name": "De Sontbrug",
+  "country": "SE",
+  "lat": 55.575,
+  "lon": 12.82,
+  "type": "rijden",
+  "icon": "brug",
+  "animal": "walvis",
+  "k": "Een heel lange brug over de zee. En dan... hup, een tunnel in!",
+  "o": "De brug tussen Zweden en Denemarken verdwijnt halverwege in de zee. Daar begint een tunnel!",
+  "a": "De Sontbrug komt uit op een zelfgemaakt eiland en gaat dan verder als tunnel. Zo blijft er ruimte voor schepen en voor vliegtuigen van Kopenhagen.",
+  "oq": [
+   "Wat komt er na de brug?",
+   [
+    "Een tunnel",
+    "Een glijbaan",
+    "Een kasteel"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waarom is een deel een tunnel?",
+    [
+     "Voor schepen en vliegtuigen",
+     "Dat is warmer",
+     "Het geld was op"
+    ],
+    0
+   ],
+   [
+    "Welke landen verbindt de brug?",
+    [
+     "Zweden en Denemarken",
+     "Noorwegen en Zweden",
+     "Finland en Zweden"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1658,
+    "Lopen over zee",
+    "In een ijskoude winter loopt een Zweeds leger over de bevroren zee naar Denemarken."
+   ],
+   [
+    2000,
+    "Open",
+    "De brug en tunnel gaan open. Auto’s én treinen kunnen erover."
+   ]
+  ],
+  "facts": {
+   "techniek": "De treinen rijden onder de auto’s door, op de onderste verdieping.",
+   "natuur": "Op het kunstmatige eiland Peberholm mochten planten en dieren zelf komen. Het zijn er nu honderden soorten."
+  },
+  "mission": {
+   "k": "Zeg ‘whoeee’ in de tunnel!",
+   "o": "Wie ziet het eerst de zee?",
+   "a": "Schat hoelang we over de brug doen, en klok het."
+  },
+  "word": [
+   "bro",
+   "brug"
+  ]
+ },
+ {
+  "id": "kopenhagen",
+  "name": "Kopenhagen: Tivoli & zeemeermin",
+  "country": "DK",
+  "lat": 55.6737,
+  "lon": 12.568,
+  "type": "pretpark",
+  "icon": "reuzenrad",
+  "animal": "zeehond",
+  "k": "Lichtjes, muziek en een zeemeermin op een steen!",
+  "o": "In Kopenhagen zit een kleine zeemeermin op een steen. En Tivoli is een heel oud pretpark vol lichtjes.",
+  "a": "Tivoli opende in 1843 en is een van de oudste pretparken ter wereld. Sprookjesschrijver Hans Christian Andersen kwam er graag. Zijn Kleine Zeemeermin zit in de haven.",
+  "oq": [
+   "Wie zit er op een steen in de haven?",
+   [
+    "Een zeemeermin",
+    "Een piraat",
+    "Een trol"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Wie schreef De kleine zeemeermin?",
+    [
+     "H.C. Andersen",
+     "Astrid Lindgren",
+     "Annie M.G. Schmidt"
+    ],
+    0
+   ],
+   [
+    "Hoe oud is Tivoli ongeveer?",
+    [
+     "Ruim 180 jaar",
+     "50 jaar",
+     "1000 jaar"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1167,
+    "Een kasteel",
+    "Bisschop Absalon bouwt een burcht bij een vissersdorp."
+   ],
+   [
+    1843,
+    "Tivoli",
+    "Tivoli gaat open, eerst nog buiten de stadswallen."
+   ],
+   [
+    1913,
+    "De zeemeermin",
+    "Het beroemde beeld krijgt zijn plek op de steen."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "In Tivoli staat een houten achtbaan uit 1914. Op elke trein zit een mens die remt!",
+   "kunst": "De Kleine Zeemeermin is maar 1 meter 25 hoog. Ben jij groter?"
+  },
+  "mission": {
+   "k": "Zoek de lichtjes!",
+   "o": "Ben jij groter dan de zeemeermin?",
+   "a": "Zoek de achtbaan met de remmer aan boord."
+  },
+  "word": [
+   "havfrue",
+   "zeemeermin"
+  ]
+ },
+ {
+  "id": "roskilde",
+  "name": "Vikingschepen in Roskilde",
+  "country": "DK",
+  "lat": 55.651,
+  "lon": 12.079,
+  "type": "viking",
+  "icon": "vikingschip",
+  "animal": "zeehond",
+  "k": "Echte vikingschepen! Roeien maar!",
+  "o": "Hier liggen vijf echte vikingschepen. Buiten bouwen ze nieuwe, precies zoals vroeger.",
+  "a": "Rond 1070 lieten de vikingen hier expres schepen zinken, om vijanden de fjord uit te houden. In 1962 kwamen ze weer boven, in duizenden stukjes.",
+  "oq": [
+   "Hoeveel oude schepen liggen er?",
+   [
+    "Vijf",
+    "Honderd",
+    "Nul"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Waarom zonken de schepen?",
+    [
+     "Expres, als blokkade",
+     "In een storm",
+     "Ze waren lek"
+    ],
+    0
+   ],
+   [
+    "Waar werd het langste schip gebouwd?",
+    [
+     "In Dublin",
+     "In Amsterdam",
+     "In Oslo"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1042,
+    "Gebouwd in Dublin",
+    "Het grote oorlogsschip wordt in Ierland gebouwd."
+   ],
+   [
+    1070,
+    "Blokkade",
+    "Inwoners laten schepen zinken in de vaargeul."
+   ],
+   [
+    1962,
+    "Puzzelen",
+    "Archeologen zetten een dam om het wrak en rapen duizenden stukken op."
+   ]
+  ],
+  "facts": {
+   "geschiedenis": "Een nagebouwd schip zeilde in 2007 van Roskilde naar Dublin, net als vroeger.",
+   "techniek": "Onderzoekers telden de jaarringen in het hout. Zo wisten ze waar en wanneer de boom groeide."
+  },
+  "mission": {
+   "k": "Roei als een viking!",
+   "o": "Zoek het langste schip.",
+   "a": "Vergelijk een handelsschip met een oorlogsschip. Noem twee verschillen."
+  },
+  "word": [
+   "skib",
+   "schip"
+  ]
+ },
+ {
+  "id": "nordkapp",
+  "name": "De Noordkaap",
+  "country": "NO",
+  "lat": 71.171,
+  "lon": 25.784,
+  "type": "wandelen",
+  "icon": "kompas",
+  "animal": "papegaaiduiker",
+  "k": "Helemaal bovenaan! Hierna komt alleen nog zee en ijs.",
+  "o": "De Noordkaap ligt bijna helemaal bovenaan Europa. In de zomer gaat de zon er wekenlang niet onder.",
+  "a": "De Noordkaap is een klif van 307 meter hoog, op 71 graden noorderbreedte. Van half mei tot eind juli gaat de zon hier niet onder.",
+  "oq": [
+   "Wat ligt er ten noorden van de Noordkaap?",
+   [
+    "Zee en ijs",
+    "De woestijn",
+    "Nederland"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Hoe hoog is de klif?",
+    [
+     "37 meter",
+     "307 meter",
+     "3007 meter"
+    ],
+    1
+   ],
+   [
+    "Hoe heet de zon die ’s nachts schijnt?",
+    [
+     "Middernachtzon",
+     "Maanzon",
+     "Poolster"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1553,
+    "Een naam",
+    "De Engelsman Richard Chancellor noemt de kaap North Cape."
+   ],
+   [
+    1664,
+    "De eerste toerist",
+    "De Italiaanse priester Francesco Negri reist in zijn eentje naar het noorden."
+   ],
+   [
+    1956,
+    "De weg",
+    "Er komt een weg naar de kaap."
+   ]
+  ],
+  "facts": {
+   "natuur": "In de winter komt de zon hier ruim twee maanden niet op.",
+   "dieren": "Rendieren van de Sami grazen hier in de zomer."
+  },
+  "mission": {
+   "k": "Wijs naar het noorden!",
+   "o": "Zoek de grote wereldbol.",
+   "a": "Zoek op de kaart welke steden nog noordelijker liggen."
+  },
+  "word": [
+   "nord",
+   "noord"
+  ]
+ },
+ {
+  "id": "rovaniemi",
+  "name": "Rovaniemi: de poolcirkel",
+  "country": "FI",
+  "lat": 66.543,
+  "lon": 25.847,
+  "type": "dieren",
+  "icon": "rendier",
+  "animal": "eland",
+  "k": "Hier wonen rendieren. En de Kerstman!",
+  "o": "In Rovaniemi loopt de poolcirkel, een onzichtbare lijn over de aarde. Je kunt erop staan!",
+  "a": "Boven de poolcirkel gaat de zon minstens één dag per jaar niet onder. De lijn ligt niet stil: hij schuift elk jaar een stukje op, omdat de aarde wiebelt.",
+  "oq": [
+   "Welke dieren wonen hier?",
+   [
+    "Rendieren",
+    "Olifanten",
+    "Kamelen"
+   ],
+   0
+  ],
+  "aq": [
+   [
+    "Ligt de poolcirkel altijd op dezelfde plek?",
+    [
+     "Ja",
+     "Nee, hij schuift",
+     "Alleen in de winter"
+    ],
+    1
+   ],
+   [
+    "Wie houden hier al eeuwen rendieren?",
+    [
+     "De Sami",
+     "De Romeinen",
+     "De Hanze"
+    ],
+    0
+   ]
+  ],
+  "time": [
+   [
+    1944,
+    "Verwoest",
+    "In de Tweede Wereldoorlog wordt bijna de hele stad verwoest."
+   ],
+   [
+    1945,
+    "Een rendier als plattegrond",
+    "Architect Alvar Aalto tekent de stad opnieuw, in de vorm van een rendierkop."
+   ]
+  ],
+  "facts": {
+   "dieren": "Ogen van rendieren veranderen van kleur: goudkleurig in de zomer, blauw in de winter.",
+   "natuur": "In de winter zie je hier vaak het noorderlicht."
+  },
+  "mission": {
+   "k": "Loop als een rendier!",
+   "o": "Spring over de poolcirkel.",
+   "a": "Zoek de rendierkop op de plattegrond van de stad."
+  },
+  "word": [
+   "poro",
+   "rendier"
+  ]
+ }
+]

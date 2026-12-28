@@ -1,0 +1,10 @@
+configuration:
+  weer:
+    name: Weerbericht ophalen
+    description: Haalt het weer op bij Open-Meteo. Alleen de coördinaten van de bestemming worden verstuurd.
+  directe_toegang:
+    name: Directe toegang op het thuisnetwerk
+    description: Sta apparaten toe zonder Home Assistant-login, via poort 8099. Iedereen op je netwerk kan de app dan openen.
+  pin_resetten:
+    name: Ouder-pincode wissen
+    description: Pincode vergeten? Zet aan, herstart de app, kies een nieuwe pincode en zet dit weer uit.

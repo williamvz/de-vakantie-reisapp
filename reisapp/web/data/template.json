@@ -1,0 +1,331 @@
+{
+ "title": "Noorwegen & Scandinavië",
+ "days": [
+  {
+   "title": "Op pad naar Denemarken",
+   "city": "Billund",
+   "lat": 55.73,
+   "lon": 9.12,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "De grote reis begint",
+     "part": "ochtend"
+    },
+    {
+     "type": "eten",
+     "title": "Picknick onderweg",
+     "part": "middag"
+    },
+    {
+     "type": "slapen",
+     "title": "Slapen in Billund",
+     "part": "avond"
+    }
+   ]
+  },
+  {
+   "title": "Een stad van steentjes",
+   "city": "Billund",
+   "lat": 55.735,
+   "lon": 9.127,
+   "acts": [
+    {
+     "type": "pretpark",
+     "title": "Legoland",
+     "part": "ochtend",
+     "placeId": "billund"
+    },
+    {
+     "type": "zwemmen",
+     "title": "Zwemmen",
+     "part": "avond"
+    }
+   ]
+  },
+  {
+   "title": "Met de boot naar Noorwegen",
+   "city": "Kristiansand",
+   "lat": 58.147,
+   "lon": 7.995,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "Naar de haven van Hirtshals",
+     "part": "ochtend"
+    },
+    {
+     "type": "veerboot",
+     "title": "Varen naar Noorwegen",
+     "part": "middag",
+     "placeId": "skagerrak"
+    },
+    {
+     "type": "eten",
+     "title": "De eerste Noorse wafel",
+     "part": "avond"
+    }
+   ]
+  },
+  {
+   "title": "Tussen de elanden",
+   "city": "Kristiansand",
+   "lat": 58.186,
+   "lon": 8.14,
+   "acts": [
+    {
+     "type": "dieren",
+     "title": "Dyreparken",
+     "part": "ochtend",
+     "placeId": "dyreparken"
+    },
+    {
+     "type": "strand",
+     "title": "Naar het strand",
+     "part": "avond"
+    }
+   ]
+  },
+  {
+   "title": "Langs de kust naar Stavanger",
+   "city": "Stavanger",
+   "lat": 58.97,
+   "lon": 5.733,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "Rijden naar Stavanger",
+     "part": "ochtend"
+    },
+    {
+     "type": "viking",
+     "title": "Zwaarden in de rots",
+     "part": "middag",
+     "placeId": "sverd"
+    }
+   ]
+  },
+  {
+   "title": "De tafel van de trollen",
+   "city": "Stavanger",
+   "lat": 58.97,
+   "lon": 5.733,
+   "acts": [
+    {
+     "type": "wandelen",
+     "title": "Preikestolen & Lysefjord",
+     "part": "ochtend",
+     "placeId": "preikestolen"
+    },
+    {
+     "type": "vrij",
+     "title": "Lekker uitrusten",
+     "part": "avond"
+    }
+   ]
+  },
+  {
+   "title": "Eilandhoppen naar Bergen",
+   "city": "Bergen",
+   "lat": 60.3975,
+   "lon": 5.3245,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "Rijden naar Bergen",
+     "part": "ochtend"
+    },
+    {
+     "type": "veerboot",
+     "title": "Met de pont over de fjord",
+     "part": "middag"
+    },
+    {
+     "type": "slapen",
+     "title": "Slapen in Bergen",
+     "part": "avond"
+    }
+   ]
+  },
+  {
+   "title": "Scheve huisjes en trollen",
+   "city": "Bergen",
+   "lat": 60.3975,
+   "lon": 5.3245,
+   "acts": [
+    {
+     "type": "stad",
+     "title": "Bryggen",
+     "part": "ochtend",
+     "placeId": "bergen"
+    },
+    {
+     "type": "trein",
+     "title": "Met Fløibanen naar het trollenbos",
+     "part": "middag",
+     "placeId": "floyen"
+    },
+    {
+     "type": "eten",
+     "title": "IJsje op de berg",
+     "part": "middag",
+     "surprise": true
+    }
+   ]
+  },
+  {
+   "title": "Naar de smalste fjord",
+   "city": "Flåm",
+   "lat": 60.863,
+   "lon": 7.114,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "Door de bergen naar Flåm",
+     "part": "ochtend"
+    },
+    {
+     "type": "boottocht",
+     "title": "Varen op de Nærøyfjord",
+     "part": "middag",
+     "placeId": "naeroyfjord"
+    }
+   ]
+  },
+  {
+   "title": "De steile trein",
+   "city": "Flåm",
+   "lat": 60.863,
+   "lon": 7.114,
+   "acts": [
+    {
+     "type": "trein",
+     "title": "Flåmsbana",
+     "part": "ochtend",
+     "placeId": "flam"
+    },
+    {
+     "type": "kamperen",
+     "title": "Marshmallows bij het vuur",
+     "part": "avond",
+     "surprise": true
+    }
+   ]
+  },
+  {
+   "title": "Een dag als viking",
+   "city": "Flåm",
+   "lat": 60.863,
+   "lon": 7.114,
+   "acts": [
+    {
+     "type": "viking",
+     "title": "Vikingdorp Njardarheimr",
+     "part": "ochtend",
+     "placeId": "gudvangen"
+    },
+    {
+     "type": "vrij",
+     "title": "Stokbrood en een spelletje",
+     "part": "avond"
+    }
+   ]
+  },
+  {
+   "title": "Draken op het dak",
+   "city": "Oslo",
+   "lat": 59.91,
+   "lon": 10.75,
+   "acts": [
+    {
+     "type": "kerk",
+     "title": "Staafkerk van Borgund",
+     "part": "ochtend",
+     "placeId": "borgund"
+    },
+    {
+     "type": "rijden",
+     "title": "Verder naar Oslo",
+     "part": "middag"
+    }
+   ]
+  },
+  {
+   "title": "Poolreizigers in Oslo",
+   "city": "Oslo",
+   "lat": 59.91,
+   "lon": 10.75,
+   "acts": [
+    {
+     "type": "museum",
+     "title": "Poolschip Fram",
+     "part": "ochtend",
+     "placeId": "oslo_fram"
+    },
+    {
+     "type": "stad",
+     "title": "Lopen op het dak van de Opera",
+     "part": "middag",
+     "placeId": "oslo_opera"
+    }
+   ]
+  },
+  {
+   "title": "Hallo Zweden!",
+   "city": "Göteborg",
+   "lat": 57.695,
+   "lon": 11.993,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "Rijden naar Göteborg",
+     "part": "ochtend"
+    },
+    {
+     "type": "pretpark",
+     "title": "Liseberg",
+     "part": "middag",
+     "placeId": "goteborg"
+    }
+   ]
+  },
+  {
+   "title": "De brug die een tunnel wordt",
+   "city": "Kopenhagen",
+   "lat": 55.6737,
+   "lon": 12.568,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "Over de Sontbrug",
+     "part": "ochtend",
+     "placeId": "oresund"
+    },
+    {
+     "type": "pretpark",
+     "title": "Tivoli & de zeemeermin",
+     "part": "middag",
+     "placeId": "kopenhagen"
+    }
+   ]
+  },
+  {
+   "title": "Weer naar huis",
+   "city": "Thuis",
+   "lat": 52.1,
+   "lon": 5.2,
+   "acts": [
+    {
+     "type": "rijden",
+     "title": "Naar huis, vol verhalen",
+     "part": "ochtend"
+    },
+    {
+     "type": "thuis",
+     "title": "Je eigen bed!",
+     "part": "avond"
+    }
+   ]
+  }
+ ]
+}

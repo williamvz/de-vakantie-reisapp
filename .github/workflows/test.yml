@@ -1,0 +1,33 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
+      - run: for f in reisapp/web/js/*.js; do node --check "$f"; done
+  bouw:
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-latest
+          - runner: ubuntu-24.04-arm # zelfde architectuur als een Raspberry Pi 5
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t reisapp reisapp
+      - name: Start de app en controleer beide poorten
+        run: |
+          docker run -d --name reis reisapp
+          sleep 6
+          docker logs reis
+          docker exec reis python3 -c "import urllib.request as u; print(u.urlopen('http://127.0.0.1:8099/api/state').read())"
+          docker exec reis python3 -c "import urllib.request as u, urllib.error as e
+          try: u.urlopen('http://127.0.0.1:8098/mcp', b'{}'); raise SystemExit('mcp hoort dicht te zijn')
+          except e.HTTPError as x: assert x.code == 401, x.code"
