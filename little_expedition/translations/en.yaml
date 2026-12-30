@@ -1,0 +1,13 @@
+configuration:
+  weather:
+    name: Fetch weather
+    description: Uses Open-Meteo. Only the coordinates of the destination are sent.
+  direct_access:
+    name: Direct access on the home network
+    description: Allow devices without Home Assistant login, through port 8099. Anyone on your network can then open the app.
+  reset_pin:
+    name: Clear parent PIN
+    description: Forgot the PIN? Turn on, restart, choose a new PIN, then turn off.
+network:
+  8098/tcp: MCP server for Claude on your home network (e.g. port 8098; not needed with a Cloudflare tunnel)
+  8099/tcp: Only needed for direct access without Home Assistant (see the documentation)
