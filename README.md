@@ -1,38 +1,44 @@
-# De Vakantie-Reisapp
+# Little Expedition
 
-Een vakantie-app voor het hele gezin, als app (add-on) voor Home Assistant. Elk kind beleeft dezelfde reis op een eigen manier.
+**English** · [Nederlands](README.nl.md)
 
-| Ervaring | Voor wie | Wat ze zien |
+A holiday app for the whole family, as an app (add-on) for Home Assistant. Every child experiences the same trip in their own way.
+
+| Experience | For whom | What they see |
 |---|---|---|
-| **Kijker** | Leest nog niet | Levende landschappen, alles aantikbaar, voorgelezen zinnen, nachtjes slapen als maantjes, stickers |
-| **Ontdekker** | Leest net | Korte hoofdstukken per dag, weetjes, missies, een quizvraag, woorden in de landstaal |
-| **Avonturier** | Leest goed, vanaf ongeveer 9 jaar | Expeditiekaart, tijdmachine, quiz, runen kraken, logboek, rangen |
+| **Spotter** | Cannot read yet | Living landscapes, everything can be tapped, sentences read aloud, nights to sleep shown as moons, stickers |
+| **Explorer** | Just learning to read | Short chapters per day, facts, missions, a quiz question, words in the local language |
+| **Adventurer** | Reads well, from about age 9 | Expedition map, time machine, quiz, cracking runes, logbook, ranks |
 
-De app kiest zelf op leeftijd en lezen. Interesses (geschiedenis, dieren, techniek…) bepalen welke weetjes voorop staan.
+The app chooses by age and reading. Interests (history, animals, technology…) decide which facts come first.
 
-Verder: verrassingen die pas op de dag zelf opengaan, autobingo, memory, zoek de trol, een tekendagboek, foto's, door ouders ingesproken verhalen, en een hemel die de echte zonnestand op de bestemming volgt. Ingebouwd: verhalen bij 28 plekken in Scandinavië en een voorbeeldreis van 16 dagen.
+Also: surprises that only open on the day itself, car bingo, memory, find the troll, a drawing diary, photos, stories recorded by parents, and a sky that follows the real position of the sun at the destination. Built in: stories for 28 places in Scandinavia and an example trip of 16 days.
 
-## Installeren
+The app is available in English and Dutch. You choose a family language, and every profile can have its own.
 
-1. Ga in Home Assistant naar **Instellingen → Apps → App-winkel → ⋮ → Repositories**.
-2. Voeg `https://github.com/williamvz/de-vakantie-reisapp` toe.
-3. Installeer **De Vakantie-Reisapp**, start hem en zet *Toon in zijbalk* aan.
-4. Open **Onze reis**, kies een pincode voor ouders en voeg je gezin toe.
+## Install
 
-De rest staat in de [documentatie](reisapp/DOCS.md), ook hoe je [Claude koppelt](reisapp/DOCS.md#claude-koppelen).
+1. In Home Assistant, go to **Settings → Apps → App store → ⋮ → Repositories**.
+2. Add `https://github.com/williamvz/de-vakantie-reisapp`.
+3. Install **Little Expedition**, start it and turn on *Show in sidebar*.
+4. Open **Little Expedition**, choose your language and a PIN for parents, and add your family.
 
-## Ontwikkelen
+The rest is in the [documentation](little_expedition/DOCS.md), including how to [connect Claude](little_expedition/DOCS.md#connect-claude).
 
-Geen buildstap en geen afhankelijkheden: Python-standaardbibliotheek en gewone JavaScript-modules.
+## Development
+
+No build step and no dependencies: the Python standard library and plain JavaScript modules.
 
 ```bash
-DATA_DIR=.data python3 reisapp/server/app.py   # app op :8099, MCP op :8098
+DATA_DIR=.data python3 little_expedition/server/app.py   # app on :8099, MCP on :8098
 ```
 
 ```bash
 python3 -m unittest discover tests
 ```
 
-Gezinsgegevens staan alleen in `/data` op je eigen apparaat, nooit in deze repository.
+Adding a language takes three files: see [`web/i18n`](little_expedition/web/i18n/README.md).
 
-Kaartgegevens: Natural Earth (publiek domein). Lettertypes: SIL Open Font License, zie `reisapp/web/fonts/LICENSE.txt`. Weer: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0).
+Family data is only stored in `/data` on your own device, never in this repository.
+
+Map data: Natural Earth (public domain). Fonts: SIL Open Font License, see `little_expedition/web/fonts/LICENSE.txt`. Weather: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0).

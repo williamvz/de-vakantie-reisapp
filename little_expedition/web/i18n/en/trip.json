@@ -1,0 +1,73 @@
+{
+  "title": "Norway & Scandinavia",
+  "days": [
+    { "title": "On our way to Denmark", "city": "Billund", "lat": 55.73, "lon": 9.12, "acts": [
+      {"type": "driving", "title": "The big trip begins", "part": "morning"},
+      {"type": "food", "title": "Picnic on the road", "part": "afternoon"},
+      {"type": "sleeping", "title": "Sleeping in Billund", "part": "evening"}
+    ] },
+    { "title": "A town made of bricks", "city": "Billund", "lat": 55.735, "lon": 9.127, "acts": [
+      {"type": "theme_park", "title": "Legoland", "part": "morning", "placeId": "billund"},
+      {"type": "swimming", "title": "Swimming", "part": "evening"}
+    ] },
+    { "title": "By boat to Norway", "city": "Kristiansand", "lat": 58.147, "lon": 7.995, "acts": [
+      {"type": "driving", "title": "To the harbour in Hirtshals", "part": "morning"},
+      {"type": "ferry", "title": "Sailing to Norway", "part": "afternoon", "placeId": "skagerrak"},
+      {"type": "food", "title": "Our first Norwegian waffle", "part": "evening"}
+    ] },
+    { "title": "Among the moose", "city": "Kristiansand", "lat": 58.186, "lon": 8.14, "acts": [
+      {"type": "animals", "title": "Dyreparken", "part": "morning", "placeId": "dyreparken"},
+      {"type": "beach", "title": "To the beach", "part": "evening"}
+    ] },
+    { "title": "Along the coast to Stavanger", "city": "Stavanger", "lat": 58.97, "lon": 5.733, "acts": [
+      {"type": "driving", "title": "Driving to Stavanger", "part": "morning"},
+      {"type": "viking", "title": "Swords in the rock", "part": "afternoon", "placeId": "swords"}
+    ] },
+    { "title": "The trolls’ table", "city": "Stavanger", "lat": 58.97, "lon": 5.733, "acts": [
+      {"type": "hiking", "title": "Preikestolen & Lysefjord", "part": "morning", "placeId": "preikestolen"},
+      {"type": "free", "title": "A good rest", "part": "evening"}
+    ] },
+    { "title": "Island hopping to Bergen", "city": "Bergen", "lat": 60.3975, "lon": 5.3245, "acts": [
+      {"type": "driving", "title": "Driving to Bergen", "part": "morning"},
+      {"type": "ferry", "title": "Across the fjord by ferry", "part": "afternoon"},
+      {"type": "sleeping", "title": "Sleeping in Bergen", "part": "evening"}
+    ] },
+    { "title": "Crooked houses and trolls", "city": "Bergen", "lat": 60.3975, "lon": 5.3245, "acts": [
+      {"type": "city", "title": "Bryggen", "part": "morning", "placeId": "bergen"},
+      {"type": "train", "title": "Up to the troll forest with Fløibanen", "part": "afternoon", "placeId": "floyen"},
+      {"type": "food", "title": "Ice cream on the mountain", "part": "afternoon", "surprise": true}
+    ] },
+    { "title": "To the narrowest fjord", "city": "Flåm", "lat": 60.863, "lon": 7.114, "acts": [
+      {"type": "driving", "title": "Through the mountains to Flåm", "part": "morning"},
+      {"type": "boat", "title": "Sailing on the Nærøyfjord", "part": "afternoon", "placeId": "naeroyfjord"}
+    ] },
+    { "title": "The steep train", "city": "Flåm", "lat": 60.863, "lon": 7.114, "acts": [
+      {"type": "train", "title": "Flåmsbana", "part": "morning", "placeId": "flam"},
+      {"type": "camping", "title": "Marshmallows by the fire", "part": "evening", "surprise": true}
+    ] },
+    { "title": "A day as a Viking", "city": "Flåm", "lat": 60.863, "lon": 7.114, "acts": [
+      {"type": "viking", "title": "Viking village Njardarheimr", "part": "morning", "placeId": "gudvangen"},
+      {"type": "free", "title": "Bread on a stick and a game", "part": "evening"}
+    ] },
+    { "title": "Dragons on the roof", "city": "Oslo", "lat": 59.91, "lon": 10.75, "acts": [
+      {"type": "church", "title": "Borgund stave church", "part": "morning", "placeId": "borgund"},
+      {"type": "driving", "title": "On to Oslo", "part": "afternoon"}
+    ] },
+    { "title": "Polar explorers in Oslo", "city": "Oslo", "lat": 59.91, "lon": 10.75, "acts": [
+      {"type": "museum", "title": "Polar ship Fram", "part": "morning", "placeId": "oslo_fram"},
+      {"type": "city", "title": "Walking on the roof of the Opera", "part": "afternoon", "placeId": "oslo_opera"}
+    ] },
+    { "title": "Hello Sweden!", "city": "Gothenburg", "lat": 57.695, "lon": 11.993, "acts": [
+      {"type": "driving", "title": "Driving to Gothenburg", "part": "morning"},
+      {"type": "theme_park", "title": "Liseberg", "part": "afternoon", "placeId": "gothenburg"}
+    ] },
+    { "title": "The bridge that becomes a tunnel", "city": "Copenhagen", "lat": 55.6737, "lon": 12.568, "acts": [
+      {"type": "driving", "title": "Across the Øresund Bridge", "part": "morning", "placeId": "oresund"},
+      {"type": "theme_park", "title": "Tivoli & the mermaid", "part": "afternoon", "placeId": "copenhagen"}
+    ] },
+    { "title": "Homeward bound", "city": "Home", "lat": 55.6737, "lon": 12.568, "acts": [
+      {"type": "driving", "title": "Home, full of stories", "part": "morning"},
+      {"type": "home", "title": "Your own bed!", "part": "evening"}
+    ] }
+  ]
+}
